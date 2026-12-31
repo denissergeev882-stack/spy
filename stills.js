@@ -20,6 +20,9 @@ const SPY_STILLS = {
   "cartoon:1": "https://s.yimg.com/ny/api/res/1.2/rXHP9MxWEHAphGsGSIZpIg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTcxOTtjZj13ZWJw/https%3A/media.zenfs.com/en/the_independent_577/0ecd3c7d7dab68a67fe39cf337fda507",
   "hp:0": "https://p3.itc.cn/q_70/images03/20200810/f6758dd64ade47c9ab95100a04717932.png",
   "hp:2": "https://contentful.harrypotter.com/usf1vwtuqyxm/Ju3iLTtymwBZRuA906sX7/3e7b16a040b8bd520c0ae13bfdc1eb50/HP-F1-philosophers-stone-harry-quidditch-match-reaching-for-snitch-web-landscape?f=top&fit=fill&w=1200",
-  "hp:3": "https://cdn2.familie.de/95/8d/cc/e589be8f2a53cf098fbfd48948_ZmMgODAwMDgwMDBmZmZmIDEyMDAgMTIwMAM5ZGU5OGFjOWI0NA%3D%3D_harry-potter-and-the-sorcerer-s-stone-daniel-radcliffe-john-hurt-2001-warner-bros-courtesy-ev.jpg"
+  "hp:3": "https://cdn2.familie.de/95/8d/cc/e589be8f2a53cf098fbfd48948_ZmMgODAwMDgwMDBmZmZmIDEyMDAgMTIwMAM5ZGU5OGFjOWI0NA%3D%3D_harry-potter-and-the-sorcerer-s-stone-daniel-radcliffe-john-hurt-2001-warner-bros-courtesy-ev.jpg",
+  "film:5": "https://n1s1.hsmedia.ru/b8/5f/f1/b85ff1c55cb4e2078c806a0a56bc87cc/690x460_0xc0a8392b_17897842441514385481.jpeg",
+  "film:10": "https://clip.cafe/img16x9/damn-doc-why-did-have-tear-up-letter.jpg",
+  "film:13": "https://m.media-amazon.com/images/M/MV5BMDQxZjkxYWYtZmEzYi00NjQyLWJjNmYtMjYyMmZkYzJkZWZkXkEyXkFqcGc%40._V1_.jpg"
 };
 globalThis.SPY_STILLS=SPY_STILLS;
