@@ -72,6 +72,22 @@ const SPY_STILLS = {
   "hp:10": "https://images.chesscomfiles.com/proxy/1.bp.blogspot.com/-YxioRd18nTU/TxrPI7fRuAI/AAAAAAAADSY/dbRhI_izpPM/s1600/Screen%2Bshot%2B2012-01-21%2Bat%2B9.02.59%2BAM/http/24bda74458.png",
   "hp:11": "https://d.wattpad.com/story_parts/173453121/images/140aef110c3d87f8.jpg",
   "hp:12": "https://media.harrypotterfanzone.com/first-flying-lesson-1050x0-c-default.jpg",
-  "hp:13": "https://imgix.bustle.com/lovelace/uploads/79/54a049f0-eb4b-0131-c066-0eb233c768fb.jpg?crop=faces&dpr=2&fit=crop&h=276&w=414"
+  "hp:13": "https://imgix.bustle.com/lovelace/uploads/79/54a049f0-eb4b-0131-c066-0eb233c768fb.jpg?crop=faces&dpr=2&fit=crop&h=276&w=414",
+  "hp:8": "https://larepublica.cronosmedia.glr.pe/migration/images/DXE6TGBIBBGP5MANL6B4OIF5N4.jpg",
+  "hp:14": "https://images.saymedia-content.com/.image/t_share/MTg0OTgxNjEzNDU2NjY0MDM5/magical-facts-about-the-cast-of-harry-potter.jpg",
+  "hp:15": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2016/12/21/12/harry-kills-basilisk.jpg",
+  "hp:16": "https://i.pinimg.com/1200x/e7/64/65/e76465555af9f6672aef294854a530af.jpg",
+  "hp:17": "https://images.pottermore.com/bxd3o8b291gf/1AGvgpGzIg4CmcsSCgAQmc/444a0cf2c26f934177eeb441e4768d4a/Boggart_WB_F3_HarryFacingBoggart_Still_100615_Land.jpg",
+  "hp:18": "https://contentful.harrypotter.com/usf1vwtuqyxm/6CiOppWI19tfQGlJ9L3urj/9d869ff2af846d4fb77857227a3358cb/dementor_3_1800x1248.png",
+  "hp:19": "https://images.moviesanywhere.com/movie-hero/9006af7fdc02b20d05832cac7c30d8c4.jpeg?r=16x9&w=2560",
+  "hp:20": "https://contentful.harrypotter.com/usf1vwtuqyxm/6rX60rO21gB9gueCNMfrn0/98462d0830c783a40de9a908aa747e57/WB-HP-F4-Goblet-of-Fire-Harry-Golden-Egg.jpg",
+  "hp:22": "https://images.csmonitor.com/csmarchives/2011/07/umbridge.jpg?alias=standard_900x600nc",
+  "hp:24": "https://images.ladbiblegroup.com/v3/assets/blt8bbf16c2d7a209e5/bltbea063b7c99d057c/624598b7c422e573014b04e3/HP.png",
+  "hp:25": "https://www.looper.com/img/gallery/the-entire-harry-potter-timeline-explained/sixth-year-at-hogwarts-1996-1646671417.jpg",
+  "hp:26": "https://www.serieously.com/app/uploads/2023/10/4-3.jpg",
+  "hp:27": "https://static.kinoafisha.info/upload/news/630746165618.jpg",
+  "hp:28": "https://contentful.harrypotter.com/usf1vwtuqyxm/1sx1uyuVia054lM6rAptry/d8691789101c6bcc4b7078a2b94b7e25/HP-F8-deathly-hallows-part-2-neville-sword-of-gryffindor-battle-of-hogwarts-web-landscape",
+  "ny:23": "https://www.toledoblade.com/image/2000/11/17/600x_q90_a4-3_cTCjpg/The-Grinch-Carrey-steals-this-holiday-show.jpg",
+  "ny:25": "https://images.fandango.com/ImageRenderer/0/0/redesign/static/img/default_poster.png/0/images/fandangoblog/Olaf_frozen_Summer.jpg"
 };
 globalThis.SPY_STILLS=SPY_STILLS;
