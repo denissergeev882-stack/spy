@@ -1,0 +1,8 @@
+'use strict';
+const assert=require('node:assert/strict'),{EventEmitter}=require('node:events');
+require('../live.js');
+const {createSession}=globalThis.PartyLiveCore;
+const peers=new Map();let seq=0;
+class Conn extends EventEmitter{constructor(){super();this.open=false}send(m){queueMicrotask(()=>this.other.emit('data',structuredClone(m)))}close(){this.open=false;this.emit('close')}}
+class Peer extends EventEmitter{constructor(id){super();this.id=typeof id==='string'?id:'guest'+(++seq);peers.set(this.id,this);queueMicrotask(()=>this.emit('open'))}connect(id){const a=new Conn(),b=new Conn();a.other=b;b.other=a;queueMicrotask(()=>{peers.get(id).emit('connection',b);a.open=b.open=true;a.emit('open');b.emit('open')});return a}destroy(){peers.delete(this.id);this.destroyed=true}}
+(async()=>{const wait=()=>new Promise(r=>setTimeout(r,20));const seen=[[],[],[]],host=createSession({Peer,code:'room',host:true,initial:{kind:'lobby'}}),guests=seen.map((a,index)=>createSession({Peer,code:'room',host:false,index,onState:s=>a.push(s)}));try{await wait();for(const a of seen)assert.equal(a.at(-1).kind,'lobby');const end=Date.now()+120000;host.publish({kind:'party',room:{g:'draw',e:end,d:120}});await wait();for(const a of seen)assert.equal(a.at(-1).room.e,end);host.publish({kind:'spy',round:1,timer:{left:120,end}});await wait();for(const a of seen)assert.equal(a.at(-1).timer.end,end);guests[0].reconnect();await wait();assert.equal(seen[0].at(-1).kind,'spy');console.log('PASS host + 3 guests, two games, common deadline, reconnect');}finally{host.close();guests.forEach(g=>g.close())}})().catch(e=>{console.error(e);process.exitCode=1});
