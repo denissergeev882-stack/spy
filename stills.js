@@ -88,6 +88,11 @@ const SPY_STILLS = {
   "hp:27": "https://static.kinoafisha.info/upload/news/630746165618.jpg",
   "hp:28": "https://contentful.harrypotter.com/usf1vwtuqyxm/1sx1uyuVia054lM6rAptry/d8691789101c6bcc4b7078a2b94b7e25/HP-F8-deathly-hallows-part-2-neville-sword-of-gryffindor-battle-of-hogwarts-web-landscape",
   "ny:23": "https://www.toledoblade.com/image/2000/11/17/600x_q90_a4-3_cTCjpg/The-Grinch-Carrey-steals-this-holiday-show.jpg",
-  "ny:25": "https://images.fandango.com/ImageRenderer/0/0/redesign/static/img/default_poster.png/0/images/fandangoblog/Olaf_frozen_Summer.jpg"
+  "ny:25": "https://images.fandango.com/ImageRenderer/0/0/redesign/static/img/default_poster.png/0/images/fandangoblog/Olaf_frozen_Summer.jpg",
+  "hp:21": "https://preprod.serieously.com/app/uploads/2023/03/harry-potter-lac-branchiflore-coupe-de-feu.jpg",
+  "ny:2": "https://m.media-amazon.com/images/M/MV5BMmEwNjJjNzYtZWQ5OS00ZGY1LTk4MWItZTM4OTM4YzE1N2I0XkEyXkFqcGc%40._V1_.jpg",
+  "ny:15": "https://fwcdn.pl/fph/78/48/97848/265023_4.1.jpg",
+  "ny:24": "https://images.squarespace-cdn.com/content/v1/57c0aac52994cae59718d791/1542504617236-8ORH9ALRDGLFWLRMPUCZ/nutcracker%2Bsoldier.jpg",
+  "ny:26": "https://i0.wp.com/popdecades.com/wp-content/uploads/2021/11/home-alone-santa.png?resize=1000%2C584&ssl=1"
 };
 globalThis.SPY_STILLS=SPY_STILLS;
