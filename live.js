@@ -1,15 +1,15 @@
 'use strict';
 (function(root){
 function createSession({Peer,code,host,index,onState,onStatus,initial=null,now=Date.now,retryMs=1500}){
- let peer=null,link=null,clients=new Map(),state=initial,closed=false,retry=null,watch=null,last=0,offset=0,epoch=0;
+ let peer=null,link=null,clients=new Map(),state=initial,closed=false,retry=null,watch=null,last=0,offset=0,epoch=0,lastState=false;
  const status=(s)=>onStatus?.(s),send=(c,m)=>{if(c?.open)try{c.send(m)}catch{}};
  const packet=()=>({type:'state',state,at:now()});
  function publish(next){if(!host)return;state=next;for(const c of clients.values())send(c,packet())}
  function reconnect(){if(closed)return;clearTimeout(retry);retry=setTimeout(start,retryMs)}
- function start(){if(closed)return;clearTimeout(retry);const id=++epoch;try{peer?.destroy()}catch{}clients.clear();link=null;status('Подключение…');if(!Peer){status('Не удалось загрузить PeerJS. Проверьте интернет.');return}
+ function start(){if(closed)return;clearTimeout(retry);const id=++epoch;try{peer?.destroy()}catch{}clients.clear();link=null;lastState=false;last=now();status('Подключение…');if(!Peer){status('Не удалось загрузить PeerJS. Проверьте интернет.');return}
  try{peer=host?new Peer(code,{host:'0.peerjs.com',port:443,path:'/',secure:true}):new Peer({host:'0.peerjs.com',port:443,path:'/',secure:true})}catch{status('Ошибка подключения');reconnect();return}
  const current=()=>!closed&&id===epoch;
- peer.on('open',()=>{if(!current())return;if(host){status('Комната онлайн');return}const c=link=peer.connect(code,{reliable:true,metadata:{index}});last=now();c.on('open',()=>{if(!current())return;last=now();send(c,{type:'hello',index});status('Подключено')});c.on('data',m=>{if(!current()||!m)return;last=now();if(m.type==='state'){offset=m.at-now();status('Подключено');onState?.(m.state)}else if(m.type==='pong'){offset=m.at-(m.sent+now())/2}});c.on('close',()=>{if(current()){status('Связь потеряна');reconnect()}});c.on('error',()=>{if(current()){status('Ошибка связи');reconnect()}})});
+ peer.on('open',()=>{if(!current())return;if(host){status('Комната онлайн');return}const c=link=peer.connect(code,{reliable:true,metadata:{index}});last=now();c.on('open',()=>{if(!current())return;last=now();send(c,{type:'hello',index});status('Подключено')});c.on('data',m=>{if(!current()||!m)return;last=now();if(m.type==='state'){if(!lastState)offset=m.at-now();lastState=true;status('Подключено');onState?.(m.state)}else if(m.type==='pong'){offset=m.at-(m.sent+now())/2}});c.on('close',()=>{if(current()){status('Связь потеряна');reconnect()}});c.on('error',()=>{if(current()){status('Ошибка связи');reconnect()}})});
  peer.on('connection',c=>{if(!host||!current()){c.close();return}let key;c.on('data',m=>{if(!current()||!m)return;if(m.type==='hello'&&Number.isInteger(m.index)&&m.index>=0&&m.index<15){key=m.index;const old=clients.get(key);clients.set(key,c);if(old&&old!==c)old.close();send(c,packet());status('Комната онлайн · '+clients.size+' подключено')}else if(m.type==='ping')send(c,{type:'pong',sent:m.sent,at:now()})});c.on('close',()=>{if(current()&&clients.get(key)===c){clients.delete(key);status('Комната онлайн · '+clients.size+' подключено')}})});
  peer.on('error',()=>{if(current()){status('Не удалось подключиться. Повторяем…');reconnect()}});peer.on('disconnected',()=>{if(current()){status('Связь с брокером потеряна');reconnect()}});
  }
