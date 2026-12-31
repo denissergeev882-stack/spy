@@ -93,6 +93,9 @@ const SPY_STILLS = {
   "ny:2": "https://m.media-amazon.com/images/M/MV5BMmEwNjJjNzYtZWQ5OS00ZGY1LTk4MWItZTM4OTM4YzE1N2I0XkEyXkFqcGc%40._V1_.jpg",
   "ny:15": "https://fwcdn.pl/fph/78/48/97848/265023_4.1.jpg",
   "ny:24": "https://images.squarespace-cdn.com/content/v1/57c0aac52994cae59718d791/1542504617236-8ORH9ALRDGLFWLRMPUCZ/nutcracker%2Bsoldier.jpg",
-  "ny:26": "https://i0.wp.com/popdecades.com/wp-content/uploads/2021/11/home-alone-santa.png?resize=1000%2C584&ssl=1"
+  "ny:26": "https://i0.wp.com/popdecades.com/wp-content/uploads/2021/11/home-alone-santa.png?resize=1000%2C584&ssl=1",
+  "hp:23": "https://images.wikia.com/harrypotter/images/3/3d/Umbridge_inspecting_Snape.jpg",
+  "hp:29": "https://cloudfront-us-east-1.images.arcpublishing.com/deseretnews/27ZIDU46BWPRLYPBKKX7C37A6I.jpg",
+  "ny:8": "https://www.debate.com.mx/__export/1734819477195/sites/debate/img/2024/12/21/cine_navidad.jpg_375108060.jpg"
 };
 globalThis.SPY_STILLS=SPY_STILLS;
