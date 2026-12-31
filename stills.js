@@ -103,7 +103,8 @@ const SPY_STILLS = {
   "ny:4": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&q=80&fm=jpg&fit=crop",
   "ny:5": "https://images.unsplash.com/photo-1467810563316-b5476525c0f9?w=900&q=80&fm=jpg&fit=crop",
   "ny:6": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900&q=80&fm=jpg&fit=crop",
-  "ny:7": "https://img.expato.nl/detskij-sad-i-prodlenka-welcome-home_screen4.jpg",
+  // Photo: O. Ivanov / Moscow Main Archive / https://www.mos.ru/news/item/84529073/ — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  "ny:7": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Ded_Moroz_and_Snegurochka_January_1966.jpg",
   "ny:9": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=900&q=80&fm=jpg&fit=crop",
   "ny:10": "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=900&q=80&fm=jpg&fit=crop",
   "ny:11": "https://www.meganoticias.mx/uploads/noticias/cuerpo/por-que-celebramos-ano-nuevo-17356645511.jpg",
