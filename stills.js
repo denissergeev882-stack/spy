@@ -52,6 +52,26 @@ const SPY_STILLS = {
   "cartoon:16": "https://i.pinimg.com/736x/41/4c/22/414c22b3789126a7f6758bf73a62fd9e.jpg",
   "cartoon:17": "https://cdn2.familie.de/72/dd/37/34c2eb8cf07f9d774669df8026_cmUgODQwIDADN2QzMjgwOTc2ZjI%3D.jpeg",
   "cartoon:18": "https://s.abcnews.com/images/Entertainment/mulan-disney-ht-180616_hpMain_16x9_1600.jpg",
-  "cartoon:19": "https://2.bp.blogspot.com/_2ucMreS1bpQ/TNqB1HQ1PnI/AAAAAAAAFvQ/wshY-uGbjqw/s1600/enredados-disney-rapunzel-tangled-flynn-rider-raiponce.jpg"
+  "cartoon:19": "https://2.bp.blogspot.com/_2ucMreS1bpQ/TNqB1HQ1PnI/AAAAAAAAFvQ/wshY-uGbjqw/s1600/enredados-disney-rapunzel-tangled-flynn-rider-raiponce.jpg",
+  "cartoon:20": "https://pic.bstarstatic.com/ugc/cb53ec0741f57840e0fe70dd82a3868bf4ec434d.jpg",
+  "cartoon:21": "https://www.intofilm.org/intofilm-production/scaledcropped/1170x548https%3A/www.intofilm.org/intofilm-production/3896/coco-ep-pixar-disney.jpg/coco-ep-pixar-disney.jpg",
+  "cartoon:22": "https://1.bp.blogspot.com/-QI50GkA7yDg/Xbr4J8K0YII/AAAAAAAACQk/fIOHU47KO6k-A2GoYy0Rb2eu5JkQoZN8gCLcBGAsYHQ/s1600/Inside%2BOut%2B-%2BYouTube%2B-%2B1_13.png",
+  "cartoon:23": "https://clip.cafe/img800/it-will-be-bold.jpg",
+  "cartoon:24": "https://static.wixstatic.com/media/7754bf_c7d3a87175ff48c9abbfca33e1c6dad0~mv2.jpg/v1/fill/w_768%2Ch_433%2Cal_c%2Cq_80%2Cenc_avif%2Cquality_auto/7754bf_c7d3a87175ff48c9abbfca33e1c6dad0~mv2.jpg",
+  "cartoon:25": "https://i.imgflip.com/8yjf29.png",
+  "cartoon:26": "https://ukr.media/static/ba/aimg/3/8/0/380207_3.jpg",
+  "cartoon:27": "https://img.gazeta.ru/files3/819/16042819/upload-1344x756-pic_32ratio_900x600-900x600-82574.jpg",
+  "cartoon:28": "https://note-store.com/upload/iblock/839/Duet-Printsessy-i-Trubadura.png",
+  "cartoon:29": "https://i.pinimg.com/736x/c9/a7/b7/c9a7b7e38acadf25bea8b732cae6b0b5.jpg",
+  "hp:1": "https://media.harrypotterfanzone.com/harry-and-ron-at-kings-cross-station.jpg",
+  "hp:4": "https://i.insider.com/5a18673d3339b0c5018b45f9?auto=webp&format=jpeg&width=800",
+  "hp:5": "https://i.pinimg.com/originals/8f/26/13/8f2613651c805a5e278b6bbc88a5f24b.jpg",
+  "hp:6": "https://c.files.bbci.co.uk/125F5/production/_92835257_potter5.jpg",
+  "hp:7": "https://cdn.concreteplayground.com/content/uploads/2019/02/Harry-Potter-order-Phoenix-5-supplied-MSO.jpg",
+  "hp:9": "https://ss.sport-express.ru/userfiles/materials/198/1984173/full.jpg",
+  "hp:10": "https://images.chesscomfiles.com/proxy/1.bp.blogspot.com/-YxioRd18nTU/TxrPI7fRuAI/AAAAAAAADSY/dbRhI_izpPM/s1600/Screen%2Bshot%2B2012-01-21%2Bat%2B9.02.59%2BAM/http/24bda74458.png",
+  "hp:11": "https://d.wattpad.com/story_parts/173453121/images/140aef110c3d87f8.jpg",
+  "hp:12": "https://media.harrypotterfanzone.com/first-flying-lesson-1050x0-c-default.jpg",
+  "hp:13": "https://imgix.bustle.com/lovelace/uploads/79/54a049f0-eb4b-0131-c066-0eb233c768fb.jpg?crop=faces&dpr=2&fit=crop&h=276&w=414"
 };
 globalThis.SPY_STILLS=SPY_STILLS;
