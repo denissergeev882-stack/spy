@@ -23,6 +23,14 @@ const SPY_STILLS = {
   "hp:3": "https://cdn2.familie.de/95/8d/cc/e589be8f2a53cf098fbfd48948_ZmMgODAwMDgwMDBmZmZmIDEyMDAgMTIwMAM5ZGU5OGFjOWI0NA%3D%3D_harry-potter-and-the-sorcerer-s-stone-daniel-radcliffe-john-hurt-2001-warner-bros-courtesy-ev.jpg",
   "film:5": "https://n1s1.hsmedia.ru/b8/5f/f1/b85ff1c55cb4e2078c806a0a56bc87cc/690x460_0xc0a8392b_17897842441514385481.jpeg",
   "film:10": "https://clip.cafe/img16x9/damn-doc-why-did-have-tear-up-letter.jpg",
-  "film:13": "https://m.media-amazon.com/images/M/MV5BMDQxZjkxYWYtZmEzYi00NjQyLWJjNmYtMjYyMmZkYzJkZWZkXkEyXkFqcGc%40._V1_.jpg"
+  "film:13": "https://m.media-amazon.com/images/M/MV5BMDQxZjkxYWYtZmEzYi00NjQyLWJjNmYtMjYyMmZkYzJkZWZkXkEyXkFqcGc%40._V1_.jpg",
+  "film:17": "https://thefilmexperience.net/storage/b32af431-3ed8-441c-9f68-a90e02b5076c.png",
+  "film:20": "https://www.sports.kz/upload/2025-12/6935688a88676.jpg",
+  "film:22": "https://cdn.dnaindia.com/sites/default/files/2015/04/24/330387-captain-america-crop.jpg",
+  "film:23": "https://www.critique-film.fr/wp-content/uploads/2011/04/gladiator-scott.jpg",
+  "film:25": "https://i0.wp.com/twincitiesgeek.com/wp-content/uploads/2017/05/the-fifth-element.jpg",
+  "film:26": "https://cloudfront-us-east-1.images.arcpublishing.com/infobae/TV2MJBR3CNGT7A75RG6UXKE2LI.jpg",
+  "cartoon:4": "https://api.s3.az1.t1.cloud/obzg62rnhe3wo5lfhbvgy4dg%3Asuper-static/prod/5eeb36773eeb411e767667a8-1900x.webp",
+  "cartoon:5": "https://n1s1.hsmedia.ru/3a/81/90/3a81906e001b3d837009e8b9ecb3d01e/591x455_1_5a222fce377a1701b5872cd657ed23a1%401402x1080_0xQuOELNSf_7972028922824210136.jpg.webp"
 };
 globalThis.SPY_STILLS=SPY_STILLS;
